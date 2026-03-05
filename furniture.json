@@ -1,0 +1,96 @@
+[{
+
+        "name": "Modern Sofa",
+        "category": "Living-Room",
+        "price": 20000,
+        "discountPercent": 5,
+        "availableQuantity": 0,
+        "isReturnApplicable": true,
+        "rating": 4.5,
+        "dimensions": {
+            "width": "200cm",
+            "height": "85cm",
+            "depth": "90cm"
+        },
+        "materials": ["Wood", "Foam", "Fabric"],
+        "colors": ["Gray", "Blue", "Beige"],
+        "images": "https://m.media-amazon.com/images/I/41+jGgSg5jL._SY300_SX300_QL70_FMwebp_.jpg",
+        "description": "A comfortable modern sofa perfect for any living room."
+    },
+    {
+
+        "name": "Wooden Coffee Table",
+        "category": "Living-Room",
+        "price": 5000,
+        "discountPercent": 5,
+        "availableQuantity": 10,
+        "isReturnApplicable": false,
+        "rating": 4.2,
+        "dimensions": {
+            "width": "120cm",
+            "height": "45cm",
+            "depth": "60cm"
+        },
+        "materials": ["Solid Wood"],
+        "colors": ["Brown", "Dark Brown"],
+        "images": "https://ii1.pepperfry.com/media/catalog/product/d/a/1100x1210/daist-coffee-table-in-exotic-teak-finish-by-a-globia-creations-daist-coffee-table-in-exotic-teak-fin-wspcms.jpg",
+        "description": "Minimal wooden coffee table with a natural finish."
+    },
+    {
+
+        "name": "Queen Size Bed",
+        "category": "Bed-Room",
+        "price": 18000,
+        "discountPercent": 10,
+        "availableQuantity": 2,
+        "isReturnApplicable": false,
+        "rating": 4.7,
+        "dimensions": {
+            "width": "160cm",
+            "height": "100cm",
+            "depth": "200cm"
+        },
+        "materials": ["Wood", "Foam"],
+        "colors": ["Beige", "Brown"],
+        "images": "https://media.landmarkshops.in/cdn-cgi/image/h=750,w=750,q=85,fit=cover/homecentre/1000014832865-1000014832865-1012_01-2100.jpg",
+        "description": "Strong and stylish queen size bed frame."
+    },
+    {
+
+        "name": "Office Chair",
+        "category": "Office",
+        "price": 3000,
+        "discountPercent": 5,
+        "availableQuantity": 20,
+        "isReturnApplicable": true,
+        "rating": 4.0,
+        "dimensions": {
+            "width": "60cm",
+            "height": "110cm",
+            "depth": "60cm"
+        },
+        "materials": ["Plastic", "Mesh", "Metal"],
+        "colors": ["Black", "Gray"],
+        "images": "https://ii1.pepperfry.com/media/catalog/product/t/a/1600x1760/tauras-lite-breathable-meshhigh-back-ergonomic-chair-in-grey-colour-tauras-lite-breathable-meshhigh--pfei6p.jpg",
+        "description": "Ergonomic office chair with adjustable height."
+    },
+    {
+
+        "name": "Laptop Table",
+        "category": "Office",
+        "discountPercent": 0,
+        "price": 12000,
+        "availableQuantity": 12,
+        "isReturnApplicable": true,
+        "rating": 3.9,
+        "dimensions": {
+            "width": "60cm",
+            "height": "75cm",
+            "depth": "40cm"
+        },
+        "materials": ["Engineered Wood"],
+        "colors": ["Brown", "White"],
+        "images": "https://ii1.pepperfry.com/media/catalog/product/a/m/1600x1760/amalet-computer-table-in-brown-maple---beige-finish-amalet-computer-table-in-brown-maple---beige-fin-f2gwha.jpg",
+        "description": "Sturdy laptop table ideal for home and office use."
+    }
+]
