@@ -1,7 +1,7 @@
 const mongoose = require("mongoose")
 
 const addressSchema = new mongoose.Schema({
-    doorNo: {type: Number,required: true},
+    doorNo: {type: String,required: true},
     street: {type: String,required: true},
     city: {type: String,required: true},
     state: {type: String,required: true},
